@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-alert-triage-prioritizer"
+version = "1.0.0"
+description = "Rank SOC alerts into a P1-P4 work queue using severity, confidence, asset criticality and alert age."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Cyber Legends", email = "info@cyberlegends.org"}]
+keywords = ["soc", "alert-triage", "siem", "incident-response"]
+
+[project.scripts]
+soc-alert-triage-prioritizer = "soc_alert_triage.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
