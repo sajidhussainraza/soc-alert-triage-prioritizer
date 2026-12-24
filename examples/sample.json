@@ -1,0 +1,44 @@
+{
+  "alerts": [
+    {
+      "id": "A-1",
+      "title": "Ransomware behaviour on file server",
+      "severity": "critical",
+      "confidence": 90,
+      "asset_criticality": 5,
+      "age_minutes": 45
+    },
+    {
+      "id": "A-2",
+      "title": "Impossible travel login",
+      "severity": "high",
+      "confidence": 70,
+      "asset_criticality": 4,
+      "age_minutes": 120
+    },
+    {
+      "id": "A-3",
+      "title": "Port scan from internal host",
+      "severity": "medium",
+      "confidence": 60,
+      "asset_criticality": 2,
+      "age_minutes": 300
+    },
+    {
+      "id": "A-4",
+      "title": "Failed logins spike",
+      "severity": "high",
+      "confidence": 85,
+      "asset_criticality": 3,
+      "age_minutes": 15
+    },
+    {
+      "id": "A-5",
+      "title": "Outdated TLS on test server",
+      "severity": "low",
+      "confidence": 95,
+      "asset_criticality": 1,
+      "age_minutes": 1440
+    }
+  ]
+}
